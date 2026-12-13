@@ -4,6 +4,16 @@
 
 This is a portfolio recreation of a project I built as an AI Cybersecurity Senior Associate in Information Security Risk Management at a global bank. **All data is synthetic.** "Harborline Financial Group," its people, applications and vendors are fictional, and no real company data was used.
 
+## At a glance
+
+![500 overdue surveys: 165 blocked on a mandatory control, 150 with inactive owners, 22 sent to human review](docs/images/headline.png)
+
+![Overdue surveys by root cause](docs/images/categories.png)
+
+![How it works: export, prompt, map to NIST, human review, report](docs/images/method.png)
+
+![Impact: from weeks of reading to about an hour](docs/images/impact.png)
+
 ## The problem
 
 Every application, whether built in-house or bought from a third-party vendor, owes an annual Security Risk Assessment (SRA) survey mapped to NIST SP 800-53. Hundreds of them went overdue, each for its own reason, and the reason lived in messy free-text work notes. Building the overdue report meant reading every thread by hand, which took weeks, so escalations went out broad and slow.
@@ -56,15 +66,19 @@ In the original workflow I ran the prompt in Copilot or Claude against the expor
 
 ## Run it
 
+Needs Python 3.10+ and Node 18+. Tested from a fresh clone.
+
 ```bash
 pip install -r requirements.txt
 npm install
 python src/generate_data.py      # 500 synthetic surveys -> data/
 python src/categorize.py         # categorize + agreement check -> output/categorized_surveys.csv
-python src/build_workbook.py     # -> output/Overdue_SRA_Survey_Report.xlsx
+python src/build_workbook.py     # -> build/Overdue_SRA_Survey_Report.xlsx
 python src/deck_stats.py         # -> deck/stats.json
-node deck/build_deck.js          # -> output/Overdue_SRA_Survey_Readout.pptx
+node deck/build_deck.js          # -> build/Overdue_SRA_Survey_Readout.pptx
 ```
+
+The data is seeded, so every run produces the same 500 surveys and the same results. Rebuilt files go to `build/`, so the finished workbook and deck in `output/` are never overwritten.
 
 ## Skills shown
 

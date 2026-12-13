@@ -2,7 +2,7 @@
 Build the overdue report workbook (xlsx, opens cleanly in Google Sheets and Excel).
 
 Input:  output/categorized_surveys.csv
-Output: output/Overdue_SRA_Survey_Report.xlsx
+Output: build/Overdue_SRA_Survey_Report.xlsx (the polished copy lives in output/)
 """
 from collections import Counter
 from pathlib import Path
@@ -228,7 +228,8 @@ def main():
         ws.cell(i, 1, t).font = Font(bold=b, size=13 if i == 1 else 11, color=NAVY if b else "000000")
     ws.column_dimensions["A"].width = 110
 
-    out = ROOT / "output" / "Overdue_SRA_Survey_Report.xlsx"
+    out = ROOT / "build" / "Overdue_SRA_Survey_Report.xlsx"
+    out.parent.mkdir(exist_ok=True)
     wb.save(out)
     print("saved", out)
 

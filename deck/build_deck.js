@@ -1,11 +1,13 @@
 // Build the overdue survey readout deck from deck/stats.json.
-// Usage: node deck/build_deck.js <path-to-apply_theme.js (optional)>
+// Usage: node deck/build_deck.js
 const fs = require("fs");
 const path = require("path");
 const pptxgen = require("pptxgenjs");
 
 const S = JSON.parse(fs.readFileSync(path.join(__dirname, "stats.json"), "utf8"));
-const OUT = path.join(__dirname, "..", "output", "Overdue_SRA_Survey_Readout.pptx");
+// Writes to build/ so a rebuild never overwrites the finished deck in output/.
+const OUT = path.join(__dirname, "..", "build", "Overdue_SRA_Survey_Readout.pptx");
+fs.mkdirSync(path.dirname(OUT), { recursive: true });
 
 const THEME = {
   name: "Overdue Triage",
