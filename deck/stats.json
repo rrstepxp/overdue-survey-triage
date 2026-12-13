@@ -1,0 +1,320 @@
+{
+ "total": 500,
+ "buckets": [
+  165,
+  90,
+  60,
+  163,
+  22
+ ],
+ "bucketNames": [
+  "Mandatory control gap",
+  "No activity",
+  "No response",
+  "Other reasons",
+  "Human review"
+ ],
+ "categories": [
+  {
+   "group": "Other Reason",
+   "cat": "Vendor Unsure / Needs Clarification",
+   "n": 10
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Risk Exception Pending",
+   "n": 12
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Decommission in Progress",
+   "n": 15
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Ownership Change",
+   "n": 21
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Incorrect Answers - Returned for Rework",
+   "n": 22
+  },
+  {
+   "group": "Human Review",
+   "cat": "Needs Human Review",
+   "n": 22
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Vendor Evidence Pending",
+   "n": 25
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Key Management",
+   "n": 28
+  },
+  {
+   "group": "Other Reason",
+   "cat": "Survey Complete - Pending Closure",
+   "n": 30
+  },
+  {
+   "group": "Mandatory Control",
+   "cat": "Mandatory Control: SailPoint",
+   "n": 38
+  },
+  {
+   "group": "Mandatory Control",
+   "cat": "Mandatory Control: V1/V0 Vulnerability",
+   "n": 38
+  },
+  {
+   "group": "Mandatory Control",
+   "cat": "Mandatory Control: Encryption",
+   "n": 44
+  },
+  {
+   "group": "Mandatory Control",
+   "cat": "Mandatory Control: MFA",
+   "n": 45
+  },
+  {
+   "group": "Other Reason",
+   "cat": "No Response / Feedback",
+   "n": 60
+  },
+  {
+   "group": "Other Reason",
+   "cat": "No Activity",
+   "n": 90
+  }
+ ],
+ "mandatory": {
+  "Encryption": {
+   "n": 44,
+   "days": 80,
+   "tp": 23
+  },
+  "MFA": {
+   "n": 45,
+   "days": 85,
+   "tp": 15
+  },
+  "SailPoint": {
+   "n": 38,
+   "days": 60,
+   "tp": 22
+  },
+  "V1/V0 Vulnerability": {
+   "n": 38,
+   "days": 64,
+   "tp": 12
+  }
+ },
+ "evp": {
+  "labels": [
+   "Keisha Pryce",
+   "Daniel Brennan",
+   "Hannah Delacroix",
+   "Liam Tanaka"
+  ],
+  "series": {
+   "Mandatory control gap": [
+    22,
+    45,
+    48,
+    50
+   ],
+   "No activity": [
+    7,
+    22,
+    26,
+    35
+   ],
+   "No response": [
+    6,
+    15,
+    21,
+    18
+   ],
+   "Other reasons": [
+    20,
+    44,
+    48,
+    51
+   ],
+   "Human review": [
+    7,
+    7,
+    4,
+    4
+   ]
+  }
+ },
+ "svp": {
+  "labels": [
+   "Diego Castillo",
+   "Brianna Delacroix",
+   "Elena Nguyen",
+   "Imani Sharma",
+   "Hannah Okafor",
+   "Tomas Ulloa",
+   "Liam Whitfield",
+   "Zara Osei",
+   "Ines Sharma",
+   "Marcus Tanaka",
+   "Grace Pryce",
+   "Avery Mendez",
+   "Henry Romano",
+   "Rosa Achebe"
+  ],
+  "series": {
+   "Mandatory control gap": [
+    12,
+    13,
+    12,
+    10,
+    10,
+    11,
+    10,
+    12,
+    14,
+    9,
+    13,
+    10,
+    12,
+    17
+   ],
+   "No activity": [
+    6,
+    4,
+    4,
+    8,
+    3,
+    2,
+    7,
+    5,
+    10,
+    11,
+    10,
+    7,
+    6,
+    7
+   ],
+   "No response": [
+    5,
+    5,
+    2,
+    2,
+    4,
+    4,
+    3,
+    6,
+    3,
+    5,
+    6,
+    4,
+    4,
+    7
+   ],
+   "Other reasons": [
+    3,
+    6,
+    9,
+    8,
+    11,
+    15,
+    12,
+    12,
+    10,
+    15,
+    9,
+    21,
+    18,
+    14
+   ],
+   "Human review": [
+    2,
+    1,
+    3,
+    2,
+    4,
+    1,
+    2,
+    0,
+    0,
+    1,
+    3,
+    0,
+    2,
+    1
+   ]
+  }
+ },
+ "type": {
+  "Third-Party": [
+   72,
+   31,
+   30,
+   98,
+   12
+  ],
+  "In-House Developed": [
+   93,
+   59,
+   30,
+   65,
+   10
+  ]
+ },
+ "typeTotals": {
+  "In-House Developed": 257,
+  "Third-Party": 243
+ },
+ "controls": [
+  {
+   "id": "SI-2",
+   "n": 98
+  },
+  {
+   "id": "AC-17",
+   "n": 89
+  },
+  {
+   "id": "IA-2(2)",
+   "n": 85
+  },
+  {
+   "id": "SC-28",
+   "n": 83
+  },
+  {
+   "id": "AC-2(1)",
+   "n": 80
+  },
+  {
+   "id": "RA-5",
+   "n": 80
+  },
+  {
+   "id": "SC-13",
+   "n": 77
+  },
+  {
+   "id": "IA-2(1)",
+   "n": 73
+  },
+  {
+   "id": "SC-8",
+   "n": 72
+  },
+  {
+   "id": "AC-6",
+   "n": 72
+  }
+ ],
+ "avgDays": 73,
+ "over90": 145
+}

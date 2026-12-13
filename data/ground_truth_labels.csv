@@ -1,0 +1,501 @@
+Survey ID,Generated Category
+SRA-26005,No Activity
+SRA-26008,Mandatory Control: V1/V0 Vulnerability
+SRA-26015,No Response / Feedback
+SRA-26021,Mandatory Control: SailPoint
+SRA-26032,Survey Complete - Pending Closure
+SRA-26038,Mandatory Control: MFA
+SRA-26043,Needs Human Review
+SRA-26050,Mandatory Control: MFA
+SRA-26062,Vendor Unsure / Needs Clarification
+SRA-26063,No Activity
+SRA-26074,Mandatory Control: V1/V0 Vulnerability
+SRA-26083,Mandatory Control: V1/V0 Vulnerability
+SRA-26086,Mandatory Control: SailPoint
+SRA-26093,Mandatory Control: SailPoint
+SRA-26103,No Activity
+SRA-26111,No Response / Feedback
+SRA-26115,Mandatory Control: Encryption
+SRA-26122,Ownership Change
+SRA-26130,Mandatory Control: SailPoint
+SRA-26134,No Response / Feedback
+SRA-26144,Ownership Change
+SRA-26148,No Activity
+SRA-26160,Mandatory Control: SailPoint
+SRA-26167,Incorrect Answers - Returned for Rework
+SRA-26172,Mandatory Control: SailPoint
+SRA-26178,No Response / Feedback
+SRA-26187,Mandatory Control: Encryption
+SRA-26190,Vendor Evidence Pending
+SRA-26202,Mandatory Control: MFA
+SRA-26206,Key Management
+SRA-26211,No Activity
+SRA-26223,Ownership Change
+SRA-26226,Mandatory Control: SailPoint
+SRA-26234,Mandatory Control: Encryption
+SRA-26244,Key Management
+SRA-26249,No Activity
+SRA-26252,Ownership Change
+SRA-26262,Mandatory Control: MFA
+SRA-26266,Mandatory Control: SailPoint
+SRA-26277,Vendor Evidence Pending
+SRA-26283,Mandatory Control: SailPoint
+SRA-26290,Vendor Unsure / Needs Clarification
+SRA-26295,Needs Human Review
+SRA-26306,Vendor Unsure / Needs Clarification
+SRA-26312,Vendor Unsure / Needs Clarification
+SRA-26315,Vendor Evidence Pending
+SRA-26322,Mandatory Control: Encryption
+SRA-26332,Decommission in Progress
+SRA-26341,Vendor Evidence Pending
+SRA-26348,Key Management
+SRA-26354,No Activity
+SRA-26360,Ownership Change
+SRA-26365,Vendor Unsure / Needs Clarification
+SRA-26377,Ownership Change
+SRA-26378,Mandatory Control: Encryption
+SRA-26386,Mandatory Control: V1/V0 Vulnerability
+SRA-26394,Decommission in Progress
+SRA-26405,Survey Complete - Pending Closure
+SRA-26410,Mandatory Control: V1/V0 Vulnerability
+SRA-26418,Mandatory Control: V1/V0 Vulnerability
+SRA-26423,Mandatory Control: SailPoint
+SRA-26432,No Activity
+SRA-26440,No Response / Feedback
+SRA-26444,Mandatory Control: MFA
+SRA-26453,Ownership Change
+SRA-26460,Vendor Evidence Pending
+SRA-26465,No Response / Feedback
+SRA-26473,No Activity
+SRA-26479,Key Management
+SRA-26484,Mandatory Control: SailPoint
+SRA-26492,Incorrect Answers - Returned for Rework
+SRA-26503,No Activity
+SRA-26506,No Response / Feedback
+SRA-26516,No Activity
+SRA-26524,Key Management
+SRA-26525,Mandatory Control: MFA
+SRA-26533,Mandatory Control: MFA
+SRA-26540,No Activity
+SRA-26551,Needs Human Review
+SRA-26553,Vendor Evidence Pending
+SRA-26565,Key Management
+SRA-26573,Ownership Change
+SRA-26575,Vendor Evidence Pending
+SRA-26583,No Activity
+SRA-26589,Key Management
+SRA-26595,Mandatory Control: V1/V0 Vulnerability
+SRA-26604,Mandatory Control: MFA
+SRA-26612,No Activity
+SRA-26620,Mandatory Control: MFA
+SRA-26623,Survey Complete - Pending Closure
+SRA-26631,Vendor Evidence Pending
+SRA-26642,No Activity
+SRA-26646,Mandatory Control: Encryption
+SRA-26651,No Activity
+SRA-26661,Mandatory Control: V1/V0 Vulnerability
+SRA-26671,Survey Complete - Pending Closure
+SRA-26673,No Activity
+SRA-26681,Vendor Evidence Pending
+SRA-26690,No Activity
+SRA-26695,No Activity
+SRA-26702,Mandatory Control: SailPoint
+SRA-26707,Mandatory Control: SailPoint
+SRA-26720,Needs Human Review
+SRA-26723,No Activity
+SRA-26732,Needs Human Review
+SRA-26738,No Activity
+SRA-26747,No Response / Feedback
+SRA-26751,Incorrect Answers - Returned for Rework
+SRA-26756,Mandatory Control: V1/V0 Vulnerability
+SRA-26768,No Response / Feedback
+SRA-26775,Mandatory Control: MFA
+SRA-26779,Survey Complete - Pending Closure
+SRA-26789,Key Management
+SRA-26797,Mandatory Control: SailPoint
+SRA-26802,No Response / Feedback
+SRA-26809,No Activity
+SRA-26817,Vendor Unsure / Needs Clarification
+SRA-26824,Risk Exception Pending
+SRA-26830,No Activity
+SRA-26835,No Activity
+SRA-26845,Vendor Evidence Pending
+SRA-26849,No Activity
+SRA-26856,Needs Human Review
+SRA-26865,No Response / Feedback
+SRA-26874,No Activity
+SRA-26876,Mandatory Control: Encryption
+SRA-26887,Vendor Evidence Pending
+SRA-26894,Ownership Change
+SRA-26901,Mandatory Control: V1/V0 Vulnerability
+SRA-26909,Mandatory Control: V1/V0 Vulnerability
+SRA-26911,Mandatory Control: SailPoint
+SRA-26918,No Activity
+SRA-26929,Incorrect Answers - Returned for Rework
+SRA-26935,No Activity
+SRA-26944,No Response / Feedback
+SRA-26950,Mandatory Control: SailPoint
+SRA-26953,Vendor Unsure / Needs Clarification
+SRA-26963,No Activity
+SRA-26972,Risk Exception Pending
+SRA-26979,No Response / Feedback
+SRA-26985,Mandatory Control: MFA
+SRA-26992,Mandatory Control: V1/V0 Vulnerability
+SRA-26997,Mandatory Control: MFA
+SRA-27006,Mandatory Control: Encryption
+SRA-27012,Incorrect Answers - Returned for Rework
+SRA-27016,No Response / Feedback
+SRA-27024,Ownership Change
+SRA-27030,Mandatory Control: Encryption
+SRA-27042,Ownership Change
+SRA-27043,Survey Complete - Pending Closure
+SRA-27053,Mandatory Control: Encryption
+SRA-27062,Decommission in Progress
+SRA-27067,Mandatory Control: V1/V0 Vulnerability
+SRA-27072,Mandatory Control: SailPoint
+SRA-27084,No Activity
+SRA-27085,No Response / Feedback
+SRA-27096,No Response / Feedback
+SRA-27103,Mandatory Control: V1/V0 Vulnerability
+SRA-27107,Vendor Unsure / Needs Clarification
+SRA-27115,No Activity
+SRA-27123,Mandatory Control: MFA
+SRA-27132,No Response / Feedback
+SRA-27135,Mandatory Control: MFA
+SRA-27143,No Activity
+SRA-27152,Vendor Evidence Pending
+SRA-27158,Mandatory Control: SailPoint
+SRA-27167,No Activity
+SRA-27169,Incorrect Answers - Returned for Rework
+SRA-27176,No Activity
+SRA-27184,Risk Exception Pending
+SRA-27192,Key Management
+SRA-27200,Incorrect Answers - Returned for Rework
+SRA-27208,Mandatory Control: V1/V0 Vulnerability
+SRA-27211,Risk Exception Pending
+SRA-27221,No Response / Feedback
+SRA-27229,Mandatory Control: Encryption
+SRA-27236,No Activity
+SRA-27240,No Activity
+SRA-27249,No Activity
+SRA-27257,No Activity
+SRA-27263,Incorrect Answers - Returned for Rework
+SRA-27270,No Response / Feedback
+SRA-27279,Mandatory Control: MFA
+SRA-27285,Needs Human Review
+SRA-27289,Mandatory Control: V1/V0 Vulnerability
+SRA-27298,No Response / Feedback
+SRA-27303,Survey Complete - Pending Closure
+SRA-27309,No Activity
+SRA-27322,Mandatory Control: MFA
+SRA-27328,Mandatory Control: Encryption
+SRA-27334,Vendor Evidence Pending
+SRA-27338,Mandatory Control: SailPoint
+SRA-27344,Mandatory Control: SailPoint
+SRA-27352,Mandatory Control: MFA
+SRA-27361,No Activity
+SRA-27369,Key Management
+SRA-27373,No Response / Feedback
+SRA-27379,Mandatory Control: SailPoint
+SRA-27388,No Response / Feedback
+SRA-27395,Mandatory Control: MFA
+SRA-27404,Mandatory Control: SailPoint
+SRA-27407,Survey Complete - Pending Closure
+SRA-27419,Mandatory Control: MFA
+SRA-27427,Decommission in Progress
+SRA-27433,Mandatory Control: MFA
+SRA-27436,No Response / Feedback
+SRA-27445,Key Management
+SRA-27450,Survey Complete - Pending Closure
+SRA-27462,Vendor Evidence Pending
+SRA-27464,Mandatory Control: Encryption
+SRA-27471,Needs Human Review
+SRA-27480,Mandatory Control: SailPoint
+SRA-27484,No Activity
+SRA-27495,Risk Exception Pending
+SRA-27500,Key Management
+SRA-27509,Key Management
+SRA-27513,No Response / Feedback
+SRA-27522,No Response / Feedback
+SRA-27531,Mandatory Control: SailPoint
+SRA-27536,Mandatory Control: Encryption
+SRA-27545,No Activity
+SRA-27551,No Activity
+SRA-27559,No Response / Feedback
+SRA-27563,Mandatory Control: Encryption
+SRA-27573,No Activity
+SRA-27578,Needs Human Review
+SRA-27583,Incorrect Answers - Returned for Rework
+SRA-27592,Mandatory Control: MFA
+SRA-27597,Vendor Evidence Pending
+SRA-27604,Incorrect Answers - Returned for Rework
+SRA-27615,Mandatory Control: V1/V0 Vulnerability
+SRA-27617,Mandatory Control: SailPoint
+SRA-27625,Mandatory Control: SailPoint
+SRA-27631,Survey Complete - Pending Closure
+SRA-27642,Needs Human Review
+SRA-27649,Mandatory Control: V1/V0 Vulnerability
+SRA-27652,Vendor Unsure / Needs Clarification
+SRA-27659,Ownership Change
+SRA-27668,No Activity
+SRA-27679,No Response / Feedback
+SRA-27685,Decommission in Progress
+SRA-27693,Key Management
+SRA-27697,No Response / Feedback
+SRA-27705,Key Management
+SRA-27713,Ownership Change
+SRA-27720,Mandatory Control: Encryption
+SRA-27724,Mandatory Control: Encryption
+SRA-27733,Incorrect Answers - Returned for Rework
+SRA-27742,Survey Complete - Pending Closure
+SRA-27747,No Activity
+SRA-27752,No Activity
+SRA-27757,No Activity
+SRA-27767,Vendor Unsure / Needs Clarification
+SRA-27772,No Activity
+SRA-27779,Incorrect Answers - Returned for Rework
+SRA-27788,No Response / Feedback
+SRA-27795,Survey Complete - Pending Closure
+SRA-27799,Needs Human Review
+SRA-27810,Vendor Evidence Pending
+SRA-27817,Mandatory Control: MFA
+SRA-27824,Vendor Unsure / Needs Clarification
+SRA-27829,No Activity
+SRA-27838,No Activity
+SRA-27844,Mandatory Control: SailPoint
+SRA-27850,Mandatory Control: V1/V0 Vulnerability
+SRA-27861,Vendor Unsure / Needs Clarification
+SRA-27868,Risk Exception Pending
+SRA-27872,Vendor Evidence Pending
+SRA-27876,Mandatory Control: SailPoint
+SRA-27885,Mandatory Control: MFA
+SRA-27891,Mandatory Control: V1/V0 Vulnerability
+SRA-27903,Survey Complete - Pending Closure
+SRA-27907,No Response / Feedback
+SRA-27914,Mandatory Control: MFA
+SRA-27918,Ownership Change
+SRA-27925,Mandatory Control: Encryption
+SRA-27932,Incorrect Answers - Returned for Rework
+SRA-27940,No Activity
+SRA-27947,Mandatory Control: MFA
+SRA-27956,Mandatory Control: Encryption
+SRA-27963,Decommission in Progress
+SRA-27967,Ownership Change
+SRA-27975,Mandatory Control: MFA
+SRA-27983,Needs Human Review
+SRA-27994,Mandatory Control: MFA
+SRA-28000,Mandatory Control: Encryption
+SRA-28003,Mandatory Control: MFA
+SRA-28014,Vendor Unsure / Needs Clarification
+SRA-28021,Incorrect Answers - Returned for Rework
+SRA-28029,No Activity
+SRA-28030,Key Management
+SRA-28039,Key Management
+SRA-28044,Vendor Evidence Pending
+SRA-28055,Ownership Change
+SRA-28060,Vendor Evidence Pending
+SRA-28068,No Response / Feedback
+SRA-28073,Vendor Unsure / Needs Clarification
+SRA-28083,Mandatory Control: SailPoint
+SRA-28089,No Activity
+SRA-28094,Key Management
+SRA-28103,Vendor Evidence Pending
+SRA-28113,No Response / Feedback
+SRA-28119,No Response / Feedback
+SRA-28125,Mandatory Control: V1/V0 Vulnerability
+SRA-28134,Mandatory Control: Encryption
+SRA-28135,Decommission in Progress
+SRA-28143,Mandatory Control: SailPoint
+SRA-28149,Mandatory Control: Encryption
+SRA-28157,Decommission in Progress
+SRA-28163,Mandatory Control: MFA
+SRA-28175,Mandatory Control: Encryption
+SRA-28182,Mandatory Control: V1/V0 Vulnerability
+SRA-28185,Survey Complete - Pending Closure
+SRA-28192,Survey Complete - Pending Closure
+SRA-28204,Vendor Evidence Pending
+SRA-28209,Mandatory Control: V1/V0 Vulnerability
+SRA-28212,Survey Complete - Pending Closure
+SRA-28225,Risk Exception Pending
+SRA-28231,Incorrect Answers - Returned for Rework
+SRA-28235,No Activity
+SRA-28240,Mandatory Control: MFA
+SRA-28252,Mandatory Control: V1/V0 Vulnerability
+SRA-28260,Key Management
+SRA-28267,Needs Human Review
+SRA-28273,Survey Complete - Pending Closure
+SRA-28281,Key Management
+SRA-28284,Needs Human Review
+SRA-28290,No Response / Feedback
+SRA-28297,Mandatory Control: MFA
+SRA-28304,Mandatory Control: Encryption
+SRA-28316,No Response / Feedback
+SRA-28317,Survey Complete - Pending Closure
+SRA-28327,No Response / Feedback
+SRA-28332,No Response / Feedback
+SRA-28339,Mandatory Control: MFA
+SRA-28349,Mandatory Control: MFA
+SRA-28357,Mandatory Control: SailPoint
+SRA-28360,No Response / Feedback
+SRA-28372,No Response / Feedback
+SRA-28374,Mandatory Control: SailPoint
+SRA-28384,No Activity
+SRA-28388,Mandatory Control: Encryption
+SRA-28397,No Activity
+SRA-28403,No Activity
+SRA-28414,No Response / Feedback
+SRA-28415,Survey Complete - Pending Closure
+SRA-28424,Risk Exception Pending
+SRA-28433,Mandatory Control: Encryption
+SRA-28437,Vendor Evidence Pending
+SRA-28443,No Response / Feedback
+SRA-28452,No Activity
+SRA-28463,Mandatory Control: Encryption
+SRA-28468,No Response / Feedback
+SRA-28474,No Activity
+SRA-28480,No Response / Feedback
+SRA-28489,Incorrect Answers - Returned for Rework
+SRA-28498,Risk Exception Pending
+SRA-28501,Mandatory Control: Encryption
+SRA-28512,Mandatory Control: V1/V0 Vulnerability
+SRA-28514,Mandatory Control: MFA
+SRA-28523,No Activity
+SRA-28527,Needs Human Review
+SRA-28536,No Response / Feedback
+SRA-28541,Survey Complete - Pending Closure
+SRA-28552,Vendor Evidence Pending
+SRA-28557,Mandatory Control: MFA
+SRA-28567,Needs Human Review
+SRA-28574,Mandatory Control: MFA
+SRA-28582,Mandatory Control: MFA
+SRA-28587,No Activity
+SRA-28593,No Activity
+SRA-28602,Mandatory Control: Encryption
+SRA-28605,No Activity
+SRA-28612,Vendor Evidence Pending
+SRA-28620,Risk Exception Pending
+SRA-28626,Vendor Unsure / Needs Clarification
+SRA-28636,No Activity
+SRA-28645,Mandatory Control: V1/V0 Vulnerability
+SRA-28646,No Activity
+SRA-28653,Survey Complete - Pending Closure
+SRA-28664,No Activity
+SRA-28667,No Activity
+SRA-28680,Incorrect Answers - Returned for Rework
+SRA-28682,Mandatory Control: V1/V0 Vulnerability
+SRA-28690,Mandatory Control: Encryption
+SRA-28697,Survey Complete - Pending Closure
+SRA-28708,Mandatory Control: V1/V0 Vulnerability
+SRA-28712,Mandatory Control: Encryption
+SRA-28718,Ownership Change
+SRA-28723,No Activity
+SRA-28732,No Response / Feedback
+SRA-28743,Key Management
+SRA-28750,No Activity
+SRA-28755,Mandatory Control: MFA
+SRA-28763,No Activity
+SRA-28766,No Activity
+SRA-28775,No Response / Feedback
+SRA-28781,Mandatory Control: Encryption
+SRA-28788,Vendor Evidence Pending
+SRA-28793,No Activity
+SRA-28805,No Activity
+SRA-28810,No Response / Feedback
+SRA-28820,Mandatory Control: SailPoint
+SRA-28824,Mandatory Control: SailPoint
+SRA-28832,Incorrect Answers - Returned for Rework
+SRA-28839,Key Management
+SRA-28844,Survey Complete - Pending Closure
+SRA-28855,Risk Exception Pending
+SRA-28859,Mandatory Control: MFA
+SRA-28869,Ownership Change
+SRA-28876,No Response / Feedback
+SRA-28878,Key Management
+SRA-28889,No Response / Feedback
+SRA-28895,No Response / Feedback
+SRA-28904,No Activity
+SRA-28910,Incorrect Answers - Returned for Rework
+SRA-28914,Ownership Change
+SRA-28921,No Activity
+SRA-28931,No Activity
+SRA-28939,Vendor Unsure / Needs Clarification
+SRA-28943,No Activity
+SRA-28951,No Activity
+SRA-28955,Survey Complete - Pending Closure
+SRA-28964,Decommission in Progress
+SRA-28968,Mandatory Control: V1/V0 Vulnerability
+SRA-28981,Incorrect Answers - Returned for Rework
+SRA-28987,Survey Complete - Pending Closure
+SRA-28995,Decommission in Progress
+SRA-29002,Mandatory Control: V1/V0 Vulnerability
+SRA-29005,Key Management
+SRA-29015,Incorrect Answers - Returned for Rework
+SRA-29022,Key Management
+SRA-29028,Mandatory Control: MFA
+SRA-29031,Survey Complete - Pending Closure
+SRA-29042,Mandatory Control: V1/V0 Vulnerability
+SRA-29046,Incorrect Answers - Returned for Rework
+SRA-29054,Mandatory Control: Encryption
+SRA-29060,Needs Human Review
+SRA-29066,No Response / Feedback
+SRA-29078,Mandatory Control: MFA
+SRA-29084,No Response / Feedback
+SRA-29090,Needs Human Review
+SRA-29100,Mandatory Control: MFA
+SRA-29103,Decommission in Progress
+SRA-29110,Decommission in Progress
+SRA-29118,Mandatory Control: SailPoint
+SRA-29122,No Response / Feedback
+SRA-29134,Mandatory Control: V1/V0 Vulnerability
+SRA-29141,Decommission in Progress
+SRA-29148,No Activity
+SRA-29156,Mandatory Control: V1/V0 Vulnerability
+SRA-29162,Key Management
+SRA-29167,Decommission in Progress
+SRA-29174,No Activity
+SRA-29184,No Activity
+SRA-29187,Ownership Change
+SRA-29192,Risk Exception Pending
+SRA-29202,Mandatory Control: SailPoint
+SRA-29209,Mandatory Control: MFA
+SRA-29214,Key Management
+SRA-29223,Survey Complete - Pending Closure
+SRA-29233,No Activity
+SRA-29239,Mandatory Control: Encryption
+SRA-29244,No Response / Feedback
+SRA-29251,No Response / Feedback
+SRA-29256,Mandatory Control: MFA
+SRA-29265,Ownership Change
+SRA-29271,Survey Complete - Pending Closure
+SRA-29281,No Response / Feedback
+SRA-29284,No Response / Feedback
+SRA-29294,Mandatory Control: MFA
+SRA-29303,Mandatory Control: SailPoint
+SRA-29308,Mandatory Control: V1/V0 Vulnerability
+SRA-29314,Mandatory Control: V1/V0 Vulnerability
+SRA-29320,Survey Complete - Pending Closure
+SRA-29330,Mandatory Control: Encryption
+SRA-29337,Needs Human Review
+SRA-29340,Key Management
+SRA-29348,No Activity
+SRA-29358,Needs Human Review
+SRA-29360,Mandatory Control: V1/V0 Vulnerability
+SRA-29370,No Response / Feedback
+SRA-29378,Mandatory Control: V1/V0 Vulnerability
+SRA-29386,Decommission in Progress
+SRA-29390,Needs Human Review
+SRA-29397,No Activity
+SRA-29407,Mandatory Control: Encryption
+SRA-29413,No Response / Feedback
+SRA-29421,Vendor Unsure / Needs Clarification
+SRA-29429,Survey Complete - Pending Closure
+SRA-29430,No Activity
+SRA-29437,Mandatory Control: V1/V0 Vulnerability
+SRA-29445,No Activity
+SRA-29457,No Response / Feedback
+SRA-29463,Vendor Unsure / Needs Clarification
+SRA-29465,No Activity
+SRA-29478,Mandatory Control: SailPoint
+SRA-29480,Needs Human Review
+SRA-29487,No Activity
+SRA-29496,No Activity

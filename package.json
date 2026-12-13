@@ -1,0 +1,15 @@
+{
+  "name": "overdue-survey-triage",
+  "version": "1.0.0",
+  "description": "Builds the overdue survey readout deck",
+  "scripts": {
+    "deck": "node deck/build_deck.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "private": true
+}
