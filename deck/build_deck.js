@@ -252,8 +252,8 @@ s = pres.addSlide({ masterName: "Dark", sectionTitle: "Method and impact" });
 s.addText("From weeks of reading to about an hour", { x: 0.6, y: 0.8, w: 8.8, h: 0.8, fontSize: 32, bold: true, color: "FFFFFF", fontFace: "Cambria", margin: 0, isTextBox: true });
 const impact = [
   ["~1 hr", "to build the overdue report, down from weeks of manually reading work notes"],
-  ["2 groups", "blocked owners get remediation asks; inactive owners get targeted escalation"],
-  ["2 controls", "added upstream: pre-overdue alerts and survey carry-forward for unchanged apps"],
+  ["2 groups", "owners stuck on a security gap get a fix-by date; owners who went quiet get escalated to their leaders"],
+  ["2 fixes", "to stop surveys going overdue again: early warnings before the due date, and reusing last year's answers when nothing changed"],
 ];
 impact.forEach(([n, b], i) => {
   const x = 0.6 + i * 3.0;
