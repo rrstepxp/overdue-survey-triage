@@ -37,6 +37,11 @@ pres.defineSlideMaster({
   objects: [{ placeholder: { options: { name: "title", type: "title", x: 0.6, y: 1.5, w: 8.8, h: 1.4, fontSize: 38, bold: true, color: HEX.lt1, fontFace: "Cambria", valign: "bottom" }, text: "" } }],
 });
 pres.defineSlideMaster({
+  title: "DarkTop",
+  background: { color: HEX.dk2 },
+  objects: [{ placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.8, w: 8.8, h: 0.8, fontSize: 32, bold: true, color: "FFFFFF", fontFace: "Cambria", valign: "middle", align: "left", margin: 0 }, text: "" } }],
+});
+pres.defineSlideMaster({
   title: "Content",
   background: { color: HEX.lt1 },
   margin: [0.5, 0.5, 0.5, 0.5],
@@ -248,8 +253,8 @@ s.addText([
 s.addNotes("The prompt is in prompts/overdue_categorization_prompt.md. The repo also has a rules-based version so anyone can rerun it without an API key.");
 
 // 11. Impact ------------------------------------------------------------------------
-s = pres.addSlide({ masterName: "Dark", sectionTitle: "Method and impact" });
-s.addText("From weeks of reading to about an hour", { x: 0.6, y: 0.8, w: 8.8, h: 0.8, fontSize: 32, bold: true, color: "FFFFFF", fontFace: "Cambria", margin: 0, isTextBox: true });
+s = pres.addSlide({ masterName: "DarkTop", sectionTitle: "Method and impact" });
+s.addText("From weeks of reading to about an hour", { placeholder: "title" });
 const impact = [
   ["~1 hr", "to build the overdue report, down from weeks of manually reading work notes"],
   ["2 groups", "owners stuck on a security gap get a fix-by date; owners who went quiet get escalated to their leaders"],
